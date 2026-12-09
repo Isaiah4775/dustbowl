@@ -6,7 +6,7 @@ A top-down airsoft skirmish. Fight bots in a dusty scrapyard arena — or host a
 
 ## Download the app
 
-Grab a build from the [v1.0.0 release](https://github.com/Isaiah4775/dustbowl/releases/tag/v1.0.0):
+Download the platform-specific build from the [v1.0.0 release](https://github.com/Isaiah4775/dustbowl/releases/tag/v1.0.0). The macOS ZIPs below contain the ready-to-run `DUSTBOWL.app`; do not use GitHub's automatically generated **Source code (zip)** archive, which contains only the project source.
 
 | Your computer | File to download |
 | --- | --- |
